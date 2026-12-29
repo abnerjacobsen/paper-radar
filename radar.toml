@@ -21,6 +21,13 @@ type = "arxiv"
 categories = ["cs.AI", "cs.CL", "cs.LG", "cs.IR", "stat.ML"]  # ["*"] = every arXiv archive
 include_cross_lists = true
 
+[[sources]]
+type = "pubmed"
+query = '("machine learning"[Title/Abstract] OR "deep learning"[Title/Abstract] OR "artificial intelligence"[Title/Abstract]) AND ("patients"[Title/Abstract] OR "clinical"[Title/Abstract])'
+days = 2
+email = "a7868783@gmail.com"
+max_records = 1200
+
 # [[sources]]
 # type = "biorxiv"          # or "medrxiv"
 # days = 1
@@ -47,21 +54,52 @@ label = "Agent evaluation"
 text = "Benchmarks or methods for evaluating LLM agents on multi-step tool-use tasks"
 
 [[interests]]
-id = "calibration"
-label = "LLM calibration"
-text = "Calibration or uncertainty estimation of language model predictions"
+id = "agents"
+label = "Agents"
+text = "The paper's main contribution is a method or system for LLM agents that use tools or browse the web"
+
 
 [[interests]]
-id = "retrieval"
-label = "RAG & retrieval"
-text = "Retrieval-augmented generation, rerankers, or retrieval quality for question answering"
-weight = 0.9               # optional, 0–1: down-weight interests that are nice-to-have
+id = "agent_eval"
+label = "Agent evaluation"
+text = "The paper's main contribution is a benchmark for evaluating agents on multi-step tasks"
+
+[[interests]]
+id = "multi_agent"
+label = "Multi-agent"
+text = "The paper studies several language model agents cooperating or competing"
+
+[[interests]]
+id = "prospective"
+label = "Prospective"
+text = "The model was tested prospectively on patients seen after the model was built"
+
+[[interests]]
+id = "external"
+label = "External validation"
+text = "The model was validated on patients from a different hospital or population than it was developed on"
+
+[[interests]]
+id = "llm_clinical"
+label = "Language models"
+text = "The paper's main contribution is a large language model applied to clinical decisions or clinical notes"
+
+# [[interests]]
+# id = "calibration"
+# label = "LLM calibration"
+# text = "Calibration or uncertainty estimation of language model predictions"
+
+# [[interests]]
+# id = "retrieval"
+# label = "RAG & retrieval"
+# text = "Retrieval-augmented generation, rerankers, or retrieval quality for question answering"
+# weight = 0.9               # optional, 0–1: down-weight interests that are nice-to-have
 
 # Papers matching an exclusion (probability >= thresholds.exclude) are filtered out.
-[[exclude]]
-id = "medical_imaging"
-label = "Medical imaging"
-text = "The main application is medical imaging such as CT or MRI scans"
+# [[exclude]]
+# id = "medical_imaging"
+# label = "Medical imaging"
+# text = "The main application is medical imaging such as CT or MRI scans"
 
 [thresholds]
 must_read = 0.80           # tune these with `paper-radar calibrate` after labelling ~30 papers
