@@ -33,9 +33,9 @@ max_records = 1200
 # days = 1
 # categories = ["neuroscience", "bioinformatics"]   # empty = all categories
 
-# [[sources]]
-# type = "huggingface"      # Hugging Face Daily Papers: upvoted papers from any arXiv category
-# min_upvotes = 20          # 5 let 30 extra papers into one radar's shortlist in a day
+[[sources]]
+type = "huggingface"      # Hugging Face Daily Papers: upvoted papers from any arXiv category
+min_upvotes = 20          # 5 let 30 extra papers into one radar's shortlist in a day
 
 # [[sources]]
 # type = "rss"              # any RSS/Atom feed: journals, lab blogs, hnrss.org, newsletters
