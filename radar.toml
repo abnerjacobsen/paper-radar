@@ -58,12 +58,6 @@ id = "agents"
 label = "Agents"
 text = "The paper's main contribution is a method or system for LLM agents that use tools or browse the web"
 
-
-[[interests]]
-id = "agent_eval"
-label = "Agent evaluation"
-text = "The paper's main contribution is a benchmark for evaluating agents on multi-step tasks"
-
 [[interests]]
 id = "multi_agent"
 label = "Multi-agent"
